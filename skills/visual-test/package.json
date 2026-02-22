@@ -1,0 +1,14 @@
+{
+  "name": "web-qa-visual-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Visual testing skill for web-qa plugin — Playwright-based screenshots, ARIA snapshots, and error capture.",
+  "main": "run.js",
+  "scripts": {
+    "postinstall": "npx playwright install chromium",
+    "test": "node run.js --aria-only --pages /"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

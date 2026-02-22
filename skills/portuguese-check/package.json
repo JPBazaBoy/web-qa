@@ -1,0 +1,14 @@
+{
+  "name": "web-qa-portuguese-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PT-BR text verification skill for web-qa plugin — accent checking, English leakage detection, placeholder detection.",
+  "main": "run.js",
+  "scripts": {
+    "postinstall": "npx playwright install chromium",
+    "test": "node run.js --pages /"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

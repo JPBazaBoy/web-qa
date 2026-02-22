@@ -1,0 +1,29 @@
+{
+  "name": "web-qa",
+  "version": "1.0.0",
+  "description": "Automated visual testing, PT-BR text verification, and error detection for web applications. Captures screenshots, ARIA snapshots, console errors, and network failures via Playwright.",
+  "author": "CentralControl",
+  "skills": [
+    {
+      "name": "visual-test",
+      "path": "skills/visual-test"
+    },
+    {
+      "name": "portuguese-check",
+      "path": "skills/portuguese-check"
+    }
+  ],
+  "agents": [
+    {
+      "name": "error-detector",
+      "path": "agents/error-detector.md"
+    },
+    {
+      "name": "auto-fixer",
+      "path": "agents/auto-fixer.md"
+    }
+  ],
+  "hooks": {
+    "path": "hooks/hooks.json"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "hooks": [
+    {
+      "event": "PostToolUse",
+      "matcher": {
+        "tool": ["Write", "Edit"],
+        "filePath": "packages/frontend/**/*.{tsx,ts,css}"
+      },
+      "exclude": {
+        "filePath": [
+          "**/*.test.*",
+          "**/*.spec.*",
+          "**/node_modules/**",
+          "**/*.config.*",
+          "**/package.json"
+        ]
+      },
+      "command": "echo '[web-qa] Frontend file changed. Consider running: /visual-test --aria-only --pages <affected-page>'",
+      "mode": "manual",
+      "description": "Suggests running visual-test after editing frontend files"
+    },
+    {
+      "event": "PostToolUse",
+      "matcher": {
+        "tool": ["Write", "Edit"],
+        "filePath": "packages/frontend/**/*.css"
+      },
+      "exclude": {
+        "filePath": [
+          "**/node_modules/**"
+        ]
+      },
+      "command": "echo '[web-qa] CSS/style file changed. Consider running: /visual-test --pages <affected-page> (to check layout)'",
+      "mode": "manual",
+      "description": "Suggests layout check after editing CSS files"
+    },
+    {
+      "event": "PostToolUse",
+      "matcher": {
+        "tool": ["Write", "Edit"],
+        "filePath": "packages/frontend/src/components/**/*.tsx"
+      },
+      "exclude": {
+        "filePath": [
+          "**/*.test.*",
+          "**/*.spec.*"
+        ]
+      },
+      "command": "echo '[web-qa] Component changed. Consider running: /portuguese-check --pages <affected-page> (to verify PT-BR text)'",
+      "mode": "manual",
+      "description": "Suggests portuguese-check after editing React components"
+    }
+  ]
+}
